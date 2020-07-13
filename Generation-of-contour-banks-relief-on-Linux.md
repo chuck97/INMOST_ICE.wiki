@@ -1,1 +1,1 @@
-Here we will analyze the process of generating the relief of the earth's continents using The Generic Mapping Tools (**gm**t). **gmt** is software package that allows user to generate earth coastline.
+Here we will analyze the process of generating the relief of the earth's continents using The Generic Mapping Tools (**gmt**). **gmt** is software package that allows user to generate earth coastline.
