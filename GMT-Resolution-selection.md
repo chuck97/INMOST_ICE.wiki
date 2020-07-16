@@ -7,4 +7,6 @@ Run:
 gmt coast -R-180/180/60/90 -Js0/90/71/1:60000000 -Bafg -Dc -W0.25p -Gchocolate -Ic -pdf arctic_crude
 ```
 
-_coast_ stands for access to shoreline database, _-R/lon1/lon2/lat1/lat2_ syntax stands for domain longitude/latitude interval, _-Js/..._ stands for conical projection, _-B_ specifies basemap, _-Dc_ stands for resolution quality (c = crude), _-W_ sets lines width, _-G[color]_ - fill all ground domains with chocolate. _-pdf_ means that result output file (arctic_crude) has _.pdf_ extension. 
+_coast_ stands for access to shoreline database, _-R/lon1/lon2/lat1/lat2_ syntax stands for domain longitude/latitude interval, _-Js/..._ stands for conical projection, _-B_ specifies basemap, _-Dc_ stands for resolution quality (c = crude), _-W_ sets lines width, _-G[color]_ - fill all ground domains with chocolate. _-pdf_ means that result output file (arctic_crude) has _.pdf_ extension. See [documentation](http://gmt.soest.hawaii.edu/doc/5.3.2/index.html) for more details.
+
+This line will produce the file _arctic_crude.pdf_:
