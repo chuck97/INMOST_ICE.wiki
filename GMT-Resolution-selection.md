@@ -34,4 +34,4 @@ To obtain coastline information just run
 ```
 gmt pscoast -R-180/180/60/90 -Dc -W -M > arctic_crude.txt
 ```
-You can change resolution parameter _-D[res]_ to gain other.
+You can change the parameter _-D[res_param]_ to gain other resolution.
