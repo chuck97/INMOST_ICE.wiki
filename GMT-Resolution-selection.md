@@ -12,3 +12,19 @@ _coast_ stands for access to shoreline database, _-R/lon1/lon2/lat1/lat2_ syntax
 This script will produce the file _arctic_crude.pdf_:
 ![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/arctic_crude.jpg?raw=true)
 
+Here we will consider all possible resolutions. 
+```
+gmt coast -R-180/180/60/90 -Js0/90/71/1:60000000 -Bafg -Dl -W0.25p -Gchocolate -Ic -pdf arctic_low
+```
+![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/arctic_low.jpg?raw=true)
+
+```
+gmt coast -R-180/180/60/90 -Js0/90/71/1:60000000 -Bafg -Di -W0.25p -Gchocolate -Ic -pdf arctic_intermediate
+```
+![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/arctic_intermediate.jpg?raw=true)
+
+```
+gmt coast -R-180/180/60/90 -Js0/90/71/1:60000000 -Bafg -Di -W0.25p -Gchocolate -Ic -pdf arctic_high
+```
+![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/arctic_high.jpg?raw=true)
+
