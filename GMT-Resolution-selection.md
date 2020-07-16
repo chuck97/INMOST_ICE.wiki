@@ -30,7 +30,7 @@ gmt coast -R-180/180/60/90 -Js0/90/71/1:60000000 -Bafg -Di -W0.25p -Gchocolate -
 
 You can choose the appropriate resolution, but note - better resolution means harder grid generation.
 
-To obtain coastline information just run
+To obtain coastline information in file **arctic_[res].txt** just run
 ```
 gmt pscoast -R-180/180/60/90 -Dc -W -M > arctic_crude.txt
 ```
