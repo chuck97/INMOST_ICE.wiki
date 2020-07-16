@@ -1,3 +1,10 @@
 If you not install **GMT** command line interface [follow instructions](https://github.com/chuck97/INMOST_ICE/wiki/Generation-of-contour-banks-relief).
 
 **GMT** uses _.nc_ (netcdf) files contains worldmap coastines, political boundaries and river maps. These files have different resolutions and as a result the size. There are 4 different types of resolution: crude, low, intermediate and high.
+
+Run:
+```
+gmt coast -R-180/180/60/90 -Js0/90/71/1:60000000 -Bafg -Dc -W0.25p -Gchocolate -Ic -pdf arctic_crude
+```
+
+_coast_ stands for access to shoreline database, _-R/lon1/lon2/lat1/lat2_ syntax stands for domain longitude/latitude interval, _-Js/..._ stands for conical projection, _-B_ specifies basemap, _-Dc_ stands for resolution quality (c = crude), _-W_ sets lines width, _-G[color]_ - fill all ground domains with chocolate. _-pdf_ means that result output file (arctic_crude) has _.pdf_ extension. 
