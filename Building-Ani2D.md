@@ -25,3 +25,5 @@ This library contains different modules:
 **aniVIEW** - a simple visualizing library producing Postscript-files of a mesh and isolines of a discrete solution.
 
 **aniC2F** - a simple C-wrapper to call mesh generation routines from package aniMBA in a C or C++ program.
+
+This library provides wide range of usefull routines but currently it is not parallel. Thus we will use only grid generating tools in this project: **aniAFT**, **aniMBA** and **aniC2F**.
