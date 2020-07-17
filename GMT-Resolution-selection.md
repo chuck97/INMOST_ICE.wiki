@@ -35,3 +35,5 @@ To obtain coastline information in file **arctic_[res].txt** just run
 gmt pscoast -R-180/180/60/90 -Dc -W -M > arctic_crude.txt
 ```
 You can change the parameter _-D[res_param]_ to gain other resolution.
+
+You can take **arctic_[res].txt** files from folder [Coastline](https://github.com/chuck97/INMOST_ICE/tree/master/Coastline), but I advise you to generate them yourself to avoid errors.
