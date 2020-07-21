@@ -14,17 +14,17 @@ This script will produce the file _arctic_crude.pdf_:
 
 Here we will consider all possible resolutions. 
 ```
-gmt coast -R-180/180/60/90 -Js0/90/71/1:60000000 -Bafg -Dl -W0.25p -Gchocolate -Ic -pdf arctic_low
+gmt coast -R-180/180/60/90 -Js0/90/71/1:60000000 -Bafg -Dl -W0.25p -Gchocolate -A0/0/1 -pdf arctic_low
 ```
 ![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/arctic_low.jpg?raw=true)
 
 ```
-gmt coast -R-180/180/60/90 -Js0/90/71/1:60000000 -Bafg -Di -W0.25p -Gchocolate -Ic -pdf arctic_intermediate
+gmt coast -R-180/180/60/90 -Js0/90/71/1:60000000 -Bafg -Di -W0.25p -Gchocolate -A0/0/1 -pdf arctic_intermediate
 ```
 ![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/arctic_intermediate.jpg?raw=true)
 
 ```
-gmt coast -R-180/180/60/90 -Js0/90/71/1:60000000 -Bafg -Di -W0.25p -Gchocolate -Ic -pdf arctic_high
+gmt coast -R-180/180/60/90 -Js0/90/71/1:60000000 -Bafg -Di -W0.25p -Gchocolate -A0/0/1 -pdf arctic_high
 ```
 ![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/arctic_high.jpg?raw=true)
 
@@ -32,7 +32,7 @@ You can choose the appropriate resolution, but note - better resolution means ha
 
 To obtain coastline information in file **arctic_[res].txt** just run
 ```
-gmt pscoast -R-180/180/60/90 -Dc -W -M > arctic_crude.txt
+gmt pscoast -R-180/180/60/90 -A0/0/1 -Dc -W -M > arctic_crude.txt
 ```
 You can change the parameter _-D[res_param]_ to gain other resolution.
 
