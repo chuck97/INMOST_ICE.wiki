@@ -4,10 +4,10 @@ If you have not installed **GMT** command line interface [follow instructions](h
 
 Run:
 ```
-gmt coast -R-180/180/60/90 -Js0/90/71/1:60000000 -Bafg -Dc -W0.25p -Gchocolate -Ic -pdf arctic_crude
+gmt coast -R-180/180/60/90 -Js0/90/71/1:60000000 -Bafg -Dc -W0.25p -Gchocolate -A0/0/1 -pdf arctic_crude
 ```
 
-_coast_ stands for access to shoreline database, _-R/lon1/lon2/lat1/lat2_ syntax stands for domain longitude/latitude interval, _-Js/..._ stands for conical projection, _-B_ specifies basemap, _-Dc_ stands for resolution quality (c = crude), _-W_ sets lines width, _-G[color]_ - fill all ground domains with chocolate. _-Ic_ means that we don't need rivers - canals only. _-pdf_ means that result output file (arctic_crude) has _.pdf_ extension. See [documentation](http://gmt.soest.hawaii.edu/doc/5.3.2/index.html) for more details.
+_coast_ stands for access to shoreline database, _-R/lon1/lon2/lat1/lat2_ syntax stands for domain longitude/latitude interval, _-Js/..._ stands for conical projection, _-B_ specifies basemap, _-Dc_ stands for resolution quality (c = crude), _-W_ sets lines width, _-G[color]_ - fill all ground domains with chocolate. _-A0/0/1_ means that we don't need rivers (we plot only coasline - it is 1 hierarchical level). _-pdf_ means that result output file (arctic_crude) has _.pdf_ extension. See [documentation](http://gmt.soest.hawaii.edu/doc/5.3.2/index.html) for more details.
 
 This script will produce the file _arctic_crude.pdf_:
 ![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/arctic_crude.jpg?raw=true)
