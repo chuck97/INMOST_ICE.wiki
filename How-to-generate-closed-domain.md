@@ -32,5 +32,13 @@ There are few problems. Firstly, at the first picture the coast of the Russian b
 
 Open the file ```[INMOST_ICE_ROOT]/Domain/data/arctic_crude_domain_external_parts.txt```. According to first picture, we have to connect parts 2+4+3 to close Russian coast, close part 4 and 0+1 to make Great Britain and Wrangel Island (after merging you have to put them in file ```[INMOST_ICE_ROOT]/Domain/data/arctic_crude_islands.txt```). **Note, that if the contour is closed -- first and the last point of it should be the same, and when skirting the polygon the ocean should remain on the right side.** 
 
+After you fix files, go to ```[INMOST_ICE_ROOT]/Domain_generator``` directory and run
+ ```
+ python plot_external_parts.py
+ python plot_islands.py 
+ ```
+You will obtain ```[INMOST_ICE_ROOT]/Domain/pictures/external_parts.png ``` and ```[INMOST_ICE_ROOT]/Domain/pictures/islands.png```.
+![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/external_2.png)
+![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/islands_1.png)
 
 
