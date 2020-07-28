@@ -30,4 +30,7 @@ to plot gained coasts using Python. Now pictures of islands and external parts a
 At first picture you can see the contours of the coast. At the second -- the contours of islands.
 There are few problems. Firstly, at the first picture the coast of the Russian border is still divided into several parts. Secondly, the contour of Great Britain and Wrangel Island is somehow not closed to the islands. I will fix this bug in the near future, but now we have to do it manually.
 
+Open the file ```[INMOST_ICE_ROOT]/Domain/data/arctic_crude_domain_external_parts.txt```. According to first picture, we have to connect 
+
+
 
