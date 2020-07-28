@@ -26,3 +26,8 @@ Type
 to plot gained coasts using Python. Now pictures of islands and external parts are availible in folder ```[INMOST_ICE_ROOT]/Domain/pictures```.
 ![external parts](https://github.com/chuck97/INMOST_ICE/blob/master/Images/external_parts.png)
 ![islands](https://github.com/chuck97/INMOST_ICE/blob/master/Images/islands.png)
+
+At first picture you can see the contours of the coast. At the second -- the contours of islands.
+There are few problems. Firstly, at the first picture the coast of the Russian border is still divided into several parts. Secondly, the contour of Great Britain and Wrangel Island is somehow not closed to the islands. I will fix this bug in the near future, but now we have to do it manually.
+
+
