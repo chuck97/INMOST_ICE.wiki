@@ -6,7 +6,7 @@ Go to the root directory of project. And type
 ```
 cd Domain_generator/Merging
 ```
-Then build code
+Then build code.
 ```
 make 
 ```
