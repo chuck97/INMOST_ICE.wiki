@@ -41,4 +41,14 @@ You will obtain ```[INMOST_ICE_ROOT]/Domain/pictures/external_parts.png ``` and 
 ![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/external_2.png)
 ![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/islands_1.png)
 
+Now we will make closure of external domain. Go to ```[INMOST_ICE_ROOT]/Domain_generator/Closure``` and run
+```
+ make
+ ./closure.exe
+```
+This code will produce new file ```[INMOST_ICE_ROOT]/Domain/data/arctic_crude_external.txt``` with closed contours of west and east arctic coasts. It simply connects the coasts along latitude 45 with a small margin.
+
+Go to ```[INMOST_ICE_ROOT]/Domain_generator``` and type ```python plot_external.py``` to see the  result in ```[INMOST_ICE_ROOT]/Domain/pictures/external.png ```
+
+![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/external.png)
 
