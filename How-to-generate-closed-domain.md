@@ -23,4 +23,5 @@ Type
  python plot_external_parts.py
  python plot_islands.py   
  ```
-to plot gained coasts using Python. Now pictures of islands and external parts are availible in folder ```[INMOST_ICE_ROOT]/Domain/pictures```
+to plot gained coasts using Python. Now pictures of islands and external parts are availible in folder ```[INMOST_ICE_ROOT]/Domain/pictures```.
+![external parts](https://github.com/chuck97/INMOST_ICE/blob/master/Images/external_parts.png)
