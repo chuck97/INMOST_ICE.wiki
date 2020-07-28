@@ -3,7 +3,7 @@
 Coastline generation and triangulation:
 * [GMT Build guide](https://github.com/chuck97/INMOST_ICE/wiki/Generation-of-contour-banks-relief)
 * [GMT Resolution selection](https://github.com/chuck97/INMOST_ICE/wiki/GMT-Resolution-selection)
-* [How to generate closed domain]()
+* [How to generate closed domain](https://github.com/chuck97/INMOST_ICE/wiki/How-to-generate-closed-domain)
 
 Ani-2D:
 * [Building guide](https://github.com/chuck97/INMOST_ICE/wiki/Building-Ani2D)
