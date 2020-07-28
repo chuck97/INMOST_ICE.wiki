@@ -25,3 +25,4 @@ Type
  ```
 to plot gained coasts using Python. Now pictures of islands and external parts are availible in folder ```[INMOST_ICE_ROOT]/Domain/pictures```.
 ![external parts](https://github.com/chuck97/INMOST_ICE/blob/master/Images/external_parts.png)
+![islands](https://github.com/chuck97/INMOST_ICE/blob/master/Images/islands.png)
