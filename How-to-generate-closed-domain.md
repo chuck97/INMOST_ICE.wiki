@@ -15,4 +15,12 @@ It will produce an executable. Type
 ./merging.exe
 ```
 to run the code.
-The source data from GMT is a set of closed and open parts of the area contour. This program connects parts of the same contour and write their rotated coordinates to file. Because of a feature at the pole, we rotate our coordinates to Euler angles (-30, -90, 0) so that the new pole falls on the geographical equator. You can specify Euler angles in file ```coords_rotation.h```. Executable will produce text files ``` arctic_crude_domain_external_parts.txt``` and ```arctic_crude_domain_islands.txt``` in folder ``` [INMOST_ICE_ROOT]/Domain/data ```
+The source data from GMT is a set of closed and open parts of the area contour. This program connects parts of the same contour and write their rotated coordinates to file. Because of a feature at the pole, we rotate our coordinates to Euler angles (-30, -90, 0) so that the new pole falls on the geographical equator. You can specify Euler angles in file ```coords_rotation.h```. Executable will produce text files ``` arctic_crude_domain_external_parts.txt``` and ```arctic_crude_domain_islands.txt``` in folder ``` [INMOST_ICE_ROOT]/Domain/data ```.
+
+Type 
+```
+ cd ..
+ python plot_external_parts.py
+ python plot_islands.py   
+ ```
+to plot gain coasts using Python. Now pictures of islands and external parts are availible in folder ```[INMOST_ICE_ROOT]/Domain/pictures```
