@@ -52,3 +52,5 @@ Go to ```[INMOST_ICE_ROOT]/Domain_generator``` and type ```python plot_external.
 
 ![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/external.png)
 
+We will use files ```[INMOST_ICE_ROOT]/Domain/data/arctic_crude_external.txt``` and ```[INMOST_ICE_ROOT]/Domain/data/arctic_crude_islands.txt``` to make triangulation.
+
