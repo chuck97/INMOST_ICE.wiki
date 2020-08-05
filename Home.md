@@ -7,7 +7,7 @@ Coastline generation and triangulation:
 * [Closure of external boundary](https://github.com/chuck97/INMOST_ICE/wiki/Closure-of-external-boundary)
 * [Coarsening](https://github.com/chuck97/INMOST_ICE/wiki/Coarsening)
 * [Regular triangulation using Ani-2D](https://github.com/chuck97/INMOST_ICE/wiki/Regular-triangulation-using-Ani2D)
-* [Thickening triangulation using Ani-2D](https://github.com/chuck97/INMOST_ICE/wiki/Thickening-triangulation-using-Ani-2D)
+* [Thickening triangulation using Ani-2D](https://github.com/chuck97/INMOST_ICE/wiki/Thickening-triangulation-using-Ani2D)
 
 Ani-2D:
 * [Ani2D building guide](https://github.com/chuck97/INMOST_ICE/wiki/Ani2D-building-guide)
