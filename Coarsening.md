@@ -8,3 +8,10 @@ There are four coarsening procedures in my code:
 * A certain vertex is fixed. If there is a segment that is close to the starting point by a distance less than the specified distance, then this segment and all previous points (up to the fixed point) are deleted (in code **Coarsening()**). This procedure allows to get rid of bays with very narrow straits.
 * Every island with less than 5 vertexes is deleted.
 
+To run code go to ``` [INMOST_ICE_ROOT]/Domain_generator/Coarsening ``` folder and type
+```
+make 
+./coarsening.exe
+```
+
+You may run ```make clean ``` in  ``` [INMOST_ICE_ROOT]/Domain_generator/Coarsening ``` folder to delete objectives and executables.
