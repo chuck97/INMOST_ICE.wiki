@@ -24,6 +24,6 @@ After that new files, that contains coarsened data are available ```arctic_crude
 
 Because islands and the external boundary are modified separately, some islands may intersect with boundary. We have to fix it manually.
 
-Practice has shown, that it is enough to get rid of islands at the top of the Western and Eastern border and remove the westernmost segment in the big blue island near the Canadian border. After these manipulations, the files will contain enough information to build a triangular grid. 
+Practice has shown, that it is enough to get rid of islands at the top of the Western and Eastern border and remove the westernmost segment in the big blue island near the Canadian border. You can do it by editing files ```[INMOST_ROOT]/Domain/data/arctic_crude_coarsened_islands.txt``` and ```[INMOST_ROOT]/Domain/data/arctic_crude_coarsened_external.txt``` After these manipulations, the files will contain enough information to build a triangular grid. 
 
 You may run ```make clean ``` in  ``` [INMOST_ICE_ROOT]/Domain_generator/Coarsening ``` folder to delete objectives and executables.
