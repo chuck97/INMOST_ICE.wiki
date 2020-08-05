@@ -6,7 +6,7 @@ Coastline generation and triangulation:
 * [Raw GMT contours merging](https://github.com/chuck97/INMOST_ICE/wiki/Raw-GMT-contours-merging)
 * [Closure of external boundary]()
 * [Coarsening]()
-* [Thickening the grid] ()
+* [Thickening the grid]()
 * [Triangulation using Ani-2D](https://github.com/chuck97/INMOST_ICE/wiki/Triangulation-using-Ani-2D)
 
 Ani-2D:
