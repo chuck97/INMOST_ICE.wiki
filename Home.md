@@ -10,7 +10,7 @@ Coastline generation and triangulation:
 * [Thickening triangulation using Ani-2D](https://github.com/chuck97/INMOST_ICE/wiki/Triangulation-using-Ani-2D)
 
 Ani-2D:
-* [Ani2D building guide](https://github.com/chuck97/INMOST_ICE/wiki/Building-Ani2D)
+* [Ani2D building guide](https://github.com/chuck97/INMOST_ICE/wiki/Ani2D-building-guide)
 
 INMOST:
 * [INMOST building guide](https://github.com/chuck97/INMOST_ICE/wiki/Building-INMOST)
