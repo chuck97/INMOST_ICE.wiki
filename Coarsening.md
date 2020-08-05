@@ -14,4 +14,6 @@ make
 ./coarsening.exe
 ```
 
+After that new files, that contains coarsened data are available ```arctic_crude_coarsened_external.txt``` , ```arctic_crude_coarsened_islands.txt``` in ```[INMOST_ICE_ROOT]/Domain/data``` folder. As well as pictures ```external_coarsened.png```, ```islands_coarsened.png``` and ```full_coarsened.png``` in ```[INMOST_ICE_ROOT]/Domain/pictures``` folder.
+
 You may run ```make clean ``` in  ``` [INMOST_ICE_ROOT]/Domain_generator/Coarsening ``` folder to delete objectives and executables.
