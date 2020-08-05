@@ -26,4 +26,10 @@ This library contains different modules:
 
 **aniC2F** - a simple C-wrapper to call mesh generation routines from package aniMBA in a C or C++ program.
 
-This library provides wide range of usefull routines but currently it is not parallel. Thus we will use only grid generating tools in this project: **aniAFT**, **aniMBA** and **aniC2F**.
+This library provides wide range of usefull routines but currently it is not parallel. Thus we will use only grid generating tools in this project: **aniAFT** and **aniVIEW**.
+
+**Note: I advise you to use Ani2D version from this repository, most likely other versions will not work!**
+
+There are two ways to build libraries: ```cmake``` and ```make```. The second way is much more easier. Make sure that you have _C_ and _Fortran_ compilers and run ```make libs``` from Ani2D root directory. All the listed static libraries should appear in ```[Ani2D_root]/lib``` folder. If you wand to install libraries use ```cmake```. Documentation in ```[Ani2D_root]/doc``` directory will help you.
+
+
