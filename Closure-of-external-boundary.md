@@ -10,4 +10,6 @@ This code will produce new file ```[INMOST_ICE_ROOT]/Domain/data/arctic_crude_ex
 
 ![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/external.png)
 
+As always you may run ```make clean``` to get rid of objectives and executables.
+
 We will use files ```[INMOST_ICE_ROOT]/Domain/data/arctic_crude_external.txt``` and ```[INMOST_ICE_ROOT]/Domain/data/arctic_crude_islands.txt``` for coarsening.
