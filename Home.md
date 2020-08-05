@@ -6,7 +6,7 @@ Coastline generation and triangulation:
 * [Raw GMT contours merging](https://github.com/chuck97/INMOST_ICE/wiki/Raw-GMT-contours-merging)
 * [Closure of external boundary](https://github.com/chuck97/INMOST_ICE/wiki/Closure-of-external-boundary)
 * [Coarsening](https://github.com/chuck97/INMOST_ICE/wiki/Coarsening)
-* [Regular triangulation using Ani-2D](https://github.com/chuck97/INMOST_ICE/wiki/Triangulation-using-Ani-2D)
+* [Regular triangulation using Ani-2D](https://github.com/chuck97/INMOST_ICE/wiki/Regular-triangulation-using-Ani2D)
 * [Thickening triangulation using Ani-2D](https://github.com/chuck97/INMOST_ICE/wiki/Triangulation-using-Ani-2D)
 
 Ani-2D:
