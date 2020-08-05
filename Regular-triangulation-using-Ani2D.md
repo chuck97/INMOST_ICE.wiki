@@ -22,8 +22,8 @@ make
 ./triangulation.exe
 ```
 
-It will produce ``full.ps``` in current folder
+It will produce ```full.ps``` in current folder
 
 ![full](https://github.com/chuck97/INMOST_ICE/blob/master/Images/full.png)
 
-Actually, there is no need to make regular triangulation with small triangles in the entire domain. The ice will never reach the Northern and Southern borders of the domain. Moreover, too large number of computational cells will overload calculations. Therefore, we will make thickening triangulation using Ani-2D next step.
+Actually, there is no need to make regular triangulation with small triangles in the entire domain. The ice will never reach the Northern and Southern borders of the domain. Moreover, too large number of computational cells will overload calculations. Therefore, we will make thickening triangulation using Ani-2D the next step.
