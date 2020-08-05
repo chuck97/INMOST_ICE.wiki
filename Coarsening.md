@@ -16,11 +16,11 @@ make
 
 After that new files, that contains coarsened data are available ```arctic_crude_coarsened_external.txt``` , ```arctic_crude_coarsened_islands.txt``` in ```[INMOST_ICE_ROOT]/Domain/data``` folder. As well as pictures ```external_coarsened.png```, ```islands_coarsened.png``` and ```full_coarsened.png``` in ```[INMOST_ICE_ROOT]/Domain/pictures``` folder.
 
-pic1
+![external coarsened](https://github.com/chuck97/INMOST_ICE/blob/master/Images/external_coarsened.png)
 
-pic2
+![islands coarsened](https://github.com/chuck97/INMOST_ICE/blob/master/Images/islands_coarsened.png)
 
-pic3
+![full coarsened](https://github.com/chuck97/INMOST_ICE/blob/master/Images/full_coarsened.png)
 
 Because islands and the external boundary are modified separately, some islands may intersect with boundary. We have to fix it manually.
 
