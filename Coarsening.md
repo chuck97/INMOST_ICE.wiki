@@ -7,3 +7,4 @@ There are four coarsening procedures in my code:
 * If three consecutive points form an angle whose degree measure is less than a certain pre-set value, then the vertex of the angle is removed (in code **RemoveCuts()**);
 * A certain vertex is fixed. If there is a segment that is close to the starting point by a distance less than the specified distance, then this segment and all previous points (up to the fixed point) are deleted (in code **Coarsening()**). This procedure allows to get rid of bays with very narrow straits.
 * Every island with less than 5 vertexes is deleted.
+
