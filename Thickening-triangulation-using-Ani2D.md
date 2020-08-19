@@ -36,7 +36,7 @@ File  ```./triangulation_output/bnd.txt ``` contains number of boundary edges an
 General characteristics of the constructed grid:
 1. The minimum size of the triangle is 0.07 in model units, which is approximately 11 km. The maximum size of a triangle is 5 times larger;
 2. The grid is based on satellite measurements of ice concentration over the past 10 years;
-3. There are 329670 vertices, 642387 triangles and 1559 boundary edges.
+3. There are 329670 vertices, 642387 triangles and 17049 boundary edges.
 
 
 
