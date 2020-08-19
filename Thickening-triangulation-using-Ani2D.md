@@ -12,7 +12,7 @@ tr_size = (min_tr_size - max_tr_size)/(1.0 - min_conc) * (concentration - min_co
 
 To determine concentration for given (lat, lon) point we perform transformation: geographical (lat, lon) -> stereographic (x,y) using mapx library and then make [bilinear interpolation](https://en.wikipedia.org/wiki/Bilinear_interpolation#:~:text=In%20mathematics%2C%20bilinear%20interpolation%20is,again%20in%20the%20other%20direction.) using the values in vertices of the square, in which was placed the point. If point is outside observation rectangle, concentration is set to 0 (there is no ice outside observation rectangle). If the observation grid point is on land, we set the ice concentration at this point equals to 1.
 
-We use maximum concentration values from 2010 to 2019.
+We use maximal concentration values from 2010 to 2019.
 
 Go to ```[INMOST_ICE]/Triangulation/Triangulation_thickening``` and run
 
