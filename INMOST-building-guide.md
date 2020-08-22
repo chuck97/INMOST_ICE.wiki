@@ -20,4 +20,9 @@ Now lets clone INMOST repository
 ```
 git clone https://github.com/INMOST-DEV/INMOST.git INMOST-0.1
 ``` 
+To download and unzip PETSc (you may use direct link as well)
+```
+wget http://ftp.mcs.anl.gov/pub/petsc/release-snapshots/petsc-lite-3.5.2.tar.gz
+tar zxf petsc-lite-3.5.2.tar.gz
+```
 
