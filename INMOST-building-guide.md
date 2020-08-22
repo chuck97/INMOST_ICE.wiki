@@ -35,7 +35,7 @@ export PETSC_ARCH=linux-intel-debug
 ./configure --with-cc=mpiicc --with-cxx=mpiicpc --with-fc=mpiifort --download-f2cblaslapack --download-metis --download-parmetis --with-mpi=1
 make all
 ``` 
-after that go to ```[INMOST_ROOT]``` and make build directory
+after that go to ```[INMOST_ROOT]```, make build directory and build INMOST with MPI, ParMetis and PETSc support
 ```
 cd ..
 mkdir -p INMOST-intel-build
