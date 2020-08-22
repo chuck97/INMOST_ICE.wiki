@@ -11,7 +11,7 @@ cmake --version
 if everything is ok, you will obtain something like that
 ![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/comp_cmake.png)
 
-Then go to ```INMOST_ROOT``` directory and type 
+Then go to ```[INMOST_ICE_ROOT]/INMOST_ROOT``` directory and type 
 ```
 export INMOST_ROOT="`pwd`"
 ```
