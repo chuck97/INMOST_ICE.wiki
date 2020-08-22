@@ -35,3 +35,19 @@ export PETSC_ARCH=linux-intel-debug
 ./configure --with-cc=mpiicc --with-cxx=mpiicpc --with-fc=mpiifort --download-f2cblaslapack --download-metis --download-parmetis --with-mpi=1
 make all
 ``` 
+after that go to ```[INMOST_ROOT]``` and make build directory
+```
+cd ..
+mkdir -p INMOST-intel-build
+cd INMOST-intel-build
+cmake -DUSE_MPI=ON \
+      -DUSE_AUTODIFF=ON \
+      -DCMAKE_C_COMPILER=icc \
+      -DCMAKE_CXX_COMPILER=icpc \
+      -DMPI_C_COMPILER=mpiicc \
+      -DMPI_CXX_COMPILER=mpiicpc \
+      -DUSE_SOLVER_PETSC=ON \
+      -DUSE_PARTITIONER_PARMETIS=ON \
+      -DPARMETIS_DIR="$PETSC_DIR/$PETSC_ARCH" \
+      - ../INMOST-0.1
+```
