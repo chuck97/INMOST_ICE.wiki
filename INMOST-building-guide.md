@@ -10,3 +10,14 @@ cmake --version
 ```
 if everything is ok, you will obtain something like that
 ![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/comp_cmake.png)
+
+Then go to ```INMOST_ROOT``` directory and type 
+```
+export INMOST_ROOT="`pwd`"
+```
+
+Now lets clone INMOST repository
+```
+git clone https://github.com/INMOST-DEV/INMOST.git INMOST-0.1
+``` 
+
