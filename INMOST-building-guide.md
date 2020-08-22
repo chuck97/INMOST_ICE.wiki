@@ -1,11 +1,13 @@
-It is nice wiki-github compiling documentation [available](https://github.com/INMOST-DEV/INMOST/wiki). We will use Linux version with MPI-intel C and C++ compiler with PETSc and ParMetis support. 
+It is nice wiki-github compiling documentation [available](https://github.com/INMOST-DEV/INMOST/wiki). We will use Linux version with MPI-intel Fortran, C and C++ compiler with PETSc and ParMetis support. 
 
 Firstly, make sure that you have compiler and cmake installed
 ```
+ifort --version
 icc --version
 icpc --version
 mpiicc --version
 mpiicpc --version
+mpiifort --version
 cmake --version
 ```
 if everything is ok, you will obtain something like that
@@ -25,4 +27,11 @@ To download and unzip PETSc (you may use direct link as well)
 wget http://ftp.mcs.anl.gov/pub/petsc/release-snapshots/petsc-lite-3.5.2.tar.gz
 tar zxf petsc-lite-3.5.2.tar.gz
 ```
-
+After that configure and build PETSc source code with additional ParMetis support using intel compilers
+```
+cd petsc-3.5.2
+export PETSC_DIR="`pwd`"
+export PETSC_ARCH=linux-intel-debug
+./configure --with-cc=mpiicc --with-cxx=mpiicpc --with-fc=mpiifort --download-f2cblaslapack --download-metis --download-parmetis --with-mpi=1
+make all
+``` 
