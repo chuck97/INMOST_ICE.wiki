@@ -49,5 +49,6 @@ cmake -DUSE_MPI=ON \
       -DUSE_SOLVER_PETSC=ON \
       -DUSE_PARTITIONER_PARMETIS=ON \
       -DPARMETIS_DIR="$PETSC_DIR/$PETSC_ARCH" \
-      - ../INMOST-0.1
+      ../INMOST-0.1
+make all
 ```
