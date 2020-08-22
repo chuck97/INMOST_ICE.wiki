@@ -9,3 +9,4 @@ mpiicpc --version
 cmake --version
 ```
 if everything is ok, you will obtain something like that
+![](https://github.com/chuck97/INMOST_ICE/blob/master/Images/comp_cmake.png)
