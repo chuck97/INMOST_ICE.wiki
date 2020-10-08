@@ -20,7 +20,7 @@ export INMOST_ROOT="`pwd`"
 
 Now lets clone INMOST repository
 ```
-git clone https://github.com/INMOST-DEV/INMOST.git INMOST-0.1
+git clone https://boogie.inm.ras.ru/terekhov/INMOST.git INMOST-0.1
 ``` 
 To download and unzip PETSc (you may use direct link as well)
 ```
