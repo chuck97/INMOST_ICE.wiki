@@ -32,7 +32,7 @@ After that configure and build PETSc source code with additional ParMetis suppor
 cd petsc-3.5.2
 export PETSC_DIR="`pwd`"
 export PETSC_ARCH=linux-intel-debug
-./configure --with-cc=mpiicc --with-cxx=mpiicpc --with-fc=mpiifort --download-f2cblaslapack --download-metis --download-parmetis --with-mpi=1  --with-shared=0
+./configure --with-cc=mpiicc --with-cxx=mpiicpc --with-fc=mpiifort --download-f2cblaslapack --download-metis --download-parmetis --with-mpi=1  --with-shared-libraries=0
 make all
 ``` 
 after that go to ```[INMOST_ROOT]```, make build directory and build INMOST with MPI, ParMetis and PETSc support
