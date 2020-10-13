@@ -43,3 +43,4 @@ cd INMOST-intel-build
 cmake -DUSE_MPI=ON -DUSE_AUTODIFF=ON -DCMAKE_C_COMPILER=icc -DCMAKE_CXX_COMPILER=icpc -DMPI_C_COMPILER=mpiicc -DMPI_CXX_COMPILER=mpiicpc -DUSE_SOLVER_PETSC=ON -DUSE_PARTITIONER_PARMETIS=ON -DPARMETIS_DIR="$PETSC_DIR/$PETSC_ARCH" -DCMAKE_CXX_FLAGS="${CMAKE_CXX_FLAGS} -gxx-name=g++-4.8" -DCMAKE_C_FLAGS="${CMAKE_C_FLAGS} -gcc-name=gcc-4.8" ../INMOST-0.1
 make all
 ```
+If you are working on h1, you have to add ```-DCMAKE_CXX_FLAGS="${CMAKE_CXX_FLAGS} -gxx-name=g++-4.8" -DCMAKE_C_FLAGS="${CMAKE_C_FLAGS} -gcc-name=gcc-4.8``` options to use old version of gcc to resolve conflicts, because on h1 there is 2017 default version of gcc and 2015 version of icc.
