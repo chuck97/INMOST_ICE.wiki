@@ -13,5 +13,5 @@ Ani-2D:
 * [Ani2D building guide](https://github.com/chuck97/INMOST_ICE/wiki/Ani2D-building-guide)
 
 INMOST:
-* [INMOST intel building guide](https://github.com/chuck97/INMOST_ICE/wiki/INMOST-building-guide)
+* [INMOST intel building guide](https://github.com/chuck97/INMOST_ICE/wiki/INMOST-intel-building-guide)
 * [INMOST gnu building guide](https://github.com/chuck97/INMOST_ICE/wiki/INMOST-gnu-building-guide)
