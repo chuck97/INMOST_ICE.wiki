@@ -1,5 +1,11 @@
 It is nice wiki-github compiling documentation [available](https://github.com/INMOST-DEV/INMOST/wiki). We will use Linux version with MPI-intel Fortran, C and C++ compiler with PETSc and ParMetis support. 
 
+If you are going to use intel compilers in INM RAS cluster, make sure, that you are in h2 node
+
+```
+ssh h2
+```
+
 Firstly, make sure that you have compiler and cmake installed
 ```
 ifort --version
