@@ -1,5 +1,7 @@
 It is nice wiki-github compiling documentation [available](https://github.com/INMOST-DEV/INMOST/wiki). We will use Linux version with MPI-gnu Fortran, C and C++ compiler with PETSc and ParMetis support. 
 
+I assume that you are working on h1 node of INM RAS cluster (might be some problems on h2).
+
 Firstly, make sure that you have compiler and cmake installed
 ```
 gfortran --version
