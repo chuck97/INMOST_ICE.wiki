@@ -32,7 +32,7 @@ After that configure and build PETSc source code with additional ParMetis suppor
 cd petsc-3.5.2
 export PETSC_DIR="`pwd`"
 export PETSC_ARCH=linux-gnu-debug
-./configure --with-cc=mpii --download-f2cblaslapack --download-metis --download-parmetis --with-mpi=1  --with-shared-libraries=0 --with-debugging=0 --with-x=0 --with-x11=0
+./configure --download-f2cblaslapack --download-metis --download-parmetis --with-mpi=1  --with-shared-libraries=0 --with-debugging=0 --with-x=0 --with-x11=0
 make all
 ``` 
 
