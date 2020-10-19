@@ -28,6 +28,6 @@ export FFLAGS='-g -O2'
 
 4) Configure current properties, and build static libraries
 ```
-./configure --prefix=../pnetcdf-intel-build
+./configure --prefix=[absolute path for pnetcdf-intel-build directory]
 make all
 ```
