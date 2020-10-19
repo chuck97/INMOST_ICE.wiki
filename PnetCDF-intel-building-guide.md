@@ -20,8 +20,9 @@ export CC=mpiicc
 export CXX=mpiicpc
 export F77=mpiifort
 export F90=mpiifort
-export CFLAGS='-gcc-name=gcc-4.8'
-export CXXFLAGS='-gxx-name=g++-4.8'
+export CFLAGS='-gcc-name=gcc-4.8 -g -O2'
+export CXXFLAGS='-gxx-name=g++-4.8 -g -O2'
+export FFLAGS='-g -O2'
 ```
 
 4) Configure current properties, and build static libraries
