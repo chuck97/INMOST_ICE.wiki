@@ -22,7 +22,7 @@ export F77=mpiifort
 export F90=mpiifort
 ```
 
-4) Configure current properties, and build
+4) Configure current properties, and build static libraries
 ```
 ./configure
 make all
