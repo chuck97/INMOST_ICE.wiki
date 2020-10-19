@@ -29,6 +29,5 @@ export FFLAGS='-g -O2'
 4) Configure current properties, and build static libraries
 ```
 ./configure --prefix=[absolute path for pnetcdf-intel-build directory]
-make
 make install
 ```
