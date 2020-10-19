@@ -1,1 +1,29 @@
-abcde
+For building parallel version of netCDF library using intel compilers, follow next steps
+(h1 node of INM RAS cluster).
+
+1) Make empty directory
+```
+mkdir PnetCDF
+cd PnetCDF
+```
+
+2) Download latest version of PnetCDF library (1.12.1) and unzip it
+```
+wget https://parallel-netcdf.github.io/Release/pnetcdf-1.12.1.tar.gz
+tar zxf pnetcdf-1.12.1.tar.gz
+cd cd pnetcdf-1.12.1/
+```
+
+3) Export intel compilers
+```
+export CC=mpiicc
+export CXX=mpiicpc
+export F77=mpiifort
+export F90=mpiifort
+```
+
+4) Configure current properties, and build
+```
+./configure
+make all
+```
